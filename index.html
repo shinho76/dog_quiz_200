@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>강아지 퀴즈 게임 🐶</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 시작 화면 -->
+  <div id="screen-welcome" class="screen active">
+    <div class="welcome-content">
+      <div class="dog-hero">🐶</div>
+      <h1>강아지 퀴즈</h1>
+      <p class="subtitle">난이도를 선택하고 강아지 품종을 맞춰보세요!</p>
+      <div class="info-badges">
+        <span class="badge">⏱️ 문제당 15초</span>
+        <span class="badge">✍️ 글자만 → 10점</span>
+        <span class="badge">📸 사진 보면 → 5점</span>
+      </div>
+      <div class="level-buttons">
+        <button class="btn-level" data-level="1">
+          <div class="level-num">1단계</div>
+          <div class="level-desc">40종 · 10문제</div>
+        </button>
+        <button class="btn-level" data-level="2">
+          <div class="level-num">2단계</div>
+          <div class="level-desc">80종 · 10문제</div>
+        </button>
+        <button class="btn-level" data-level="3">
+          <div class="level-num">3단계</div>
+          <div class="level-desc">120종 · 10문제</div>
+        </button>
+        <button class="btn-level" data-level="4">
+          <div class="level-num">4단계</div>
+          <div class="level-desc">160종 · 10문제</div>
+        </button>
+        <button class="btn-level" data-level="5">
+          <div class="level-num">5단계</div>
+          <div class="level-desc">200종 · 10문제</div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 퀴즈 화면 -->
+  <div id="screen-quiz" class="screen">
+    <div class="quiz-header">
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <div class="quiz-info">
+        <span id="question-num">1 / 10</span>
+        <span id="timer">⏱️ 15</span>
+        <span id="current-score">0점</span>
+      </div>
+    </div>
+
+    <div class="quiz-body">
+      <div id="flip-card" class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <p class="hint-label">🐾 강아지 설명</p>
+            <p id="description" class="description"></p>
+            <p class="flip-hint">👆 카드를 탭하면 사진을 볼 수 있어요</p>
+          </div>
+          <div class="flip-card-back">
+            <img id="breed-image" src="" alt="강아지">
+          </div>
+        </div>
+      </div>
+
+      <div id="answer-grid" class="answer-grid"></div>
+    </div>
+
+    <div id="breed-info-sheet" class="info-sheet">
+      <div class="info-sheet-content">
+        <button class="info-close">×</button>
+        <h3 id="info-name"></h3>
+        <p id="info-description"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 결과 화면 -->
+  <div id="screen-end" class="screen">
+    <div class="end-content">
+      <div class="end-grade-emoji" id="end-emoji">🏆</div>
+      <h2 id="end-title">강아지 마스터!</h2>
+      <p class="end-level" id="end-level">5단계 (200종)</p>
+      <p class="end-score">
+        <span id="end-score-val">100</span> / 100 점
+      </p>
+      <p id="end-message" class="end-message"></p>
+      <div class="end-level-buttons">
+        <button class="btn-level-end" data-level="1">
+          <div class="level-num">1단계</div>
+          <div class="level-desc">40종</div>
+        </button>
+        <button class="btn-level-end" data-level="2">
+          <div class="level-num">2단계</div>
+          <div class="level-desc">80종</div>
+        </button>
+        <button class="btn-level-end" data-level="3">
+          <div class="level-num">3단계</div>
+          <div class="level-desc">120종</div>
+        </button>
+        <button class="btn-level-end" data-level="4">
+          <div class="level-num">4단계</div>
+          <div class="level-desc">160종</div>
+        </button>
+        <button class="btn-level-end" data-level="5">
+          <div class="level-num">5단계</div>
+          <div class="level-desc">200종</div>
+        </button>
+      </div>
+      <button id="btn-home" class="btn-secondary">처음으로 🏠</button>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+  <audio id="sound-correct" src="audio/bark.mp3"></audio>
+  <audio id="sound-wrong" src="audio/growl.mp3"></audio>
+
+  <script src="js/data.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
