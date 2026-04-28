@@ -45,9 +45,9 @@ function shuffle(arr) {
 const DECK_KEY     = 'dog_quiz_deck';
 const DECK_VER_KEY = 'dog_quiz_deck_ver';
 
-// 단계별 견종 수 계산 (40종씩 증가)
+// 단계별 견종 수 계산 (40종씩)
 function getBreedsForLevel(level) {
-  const count = level * 40; // 1단계=40, 2단계=80, 3단계=120, 4단계=160, 5단계=200
+  const count = level * 40;
   return BREEDS.slice(0, Math.min(count, 200));
 }
 

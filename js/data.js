@@ -970,3 +970,533 @@ const BREEDS = [
     description: '스페인 피레네 출신의 거대한 견종! 곰과 늑대로부터 가축을 지켰어요. 온순하고 차분한 수호견이랍니다. 🐻',
   },
   {
+    korean: '아이리시 울프하운드', english: 'Irish Wolfhound',
+    apiPath: 'wolfhound/irish', wikiTitle: 'Irish Wolfhound',
+    description: '세계에서 가장 큰 견종! 늑대 사냥에 쓰였어요. 온순하고 다정한 거인 견종이랍니다. 🐺',
+  },
+  {
+    korean: '스코티시 디어하운드', english: 'Scottish Deerhound',
+    apiPath: 'deerhound', wikiTitle: 'Scottish Deerhound',
+    description: '스코틀랜드 귀족의 사슴 사냥개! 우아하고 빠른 사이트하운드예요. 온순하고 위엄 있는 견종이랍니다. 🦌',
+  },
+  {
+    korean: '살루키', english: 'Saluki',
+    apiPath: 'saluki', wikiTitle: 'Saluki',
+    description: '중동의 고대 사냥개! 가장 오래된 견종 중 하나예요. 우아하고 독립적인 사이트하운드랍니다. 🏜️',
+  },
+  {
+    korean: '아프간 하운드', english: 'Afghan Hound',
+    apiPath: 'hound/afghan', wikiTitle: 'Afghan Hound',
+    description: '실크처럼 긴 털의 아프가니스탄 사냥개! 귀족적이고 독립적이에요. 도도하고 우아한 견종이랍니다. 👑',
+  },
+  {
+    korean: '보르조이', english: 'Borzoi',
+    apiPath: 'borzoi', wikiTitle: 'Borzoi',
+    description: '러시아 귀족의 늑대 사냥개! 우아하고 빠른 사이트하운드예요. 조용하고 품위 있는 견종이랍니다. 🇷🇺',
+  },
+  {
+    korean: '그레이트 데인', english: 'Great Dane',
+    apiPath: 'dane/great', wikiTitle: 'Great Dane',
+    description: '독일 출신의 초대형 견종! 온순한 거인이라 불려요. 다정하고 위엄 있는 견종이랍니다. 🦒',
+  },
+  {
+    korean: '세인트 버나드', english: 'Saint Bernard',
+    apiPath: 'stbernard', wikiTitle: 'Saint Bernard',
+    description: '스위스 알프스 구조견! 눈 속에서 사람을 구했어요. 온순하고 충성스러운 거대 견종이랍니다. 🏔️',
+  },
+  {
+    korean: '뉴펀들랜드', english: 'Newfoundland',
+    apiPath: 'newfoundland', wikiTitle: 'Newfoundland',
+    description: '캐나다 출신의 수영 전문 구조견! 물갈퀴와 방수 털이 있어요. 온순하고 다정한 거대 견종이랍니다. 🌊',
+  },
+  {
+    korean: '레온베르거', english: 'Leonberger',
+    apiPath: 'leonberg', wikiTitle: 'Leonberger',
+    description: '독일 출신의 사자 같은 거대 견종! 가족견으로 인기예요. 온순하고 다정한 거인이랍니다. 🦁',
+  },
+  {
+    korean: '버니즈 마운틴 독', english: 'Bernese Mountain Dog',
+    apiPath: 'mountain/bernese', wikiTitle: 'Bernese Mountain Dog',
+    description: '스위스 산악 지대의 농장견! 삼색 털이 아름다워요. 온순하고 충성스러운 대형견이랍니다. 🏔️',
+  },
+  {
+    korean: '그레이터 스위스 마운틴 독', english: 'Greater Swiss Mountain Dog',
+    apiPath: 'mountain/swiss', wikiTitle: 'Greater Swiss Mountain Dog',
+    description: '스위스 최대 견종! 수레를 끌던 작업견이에요. 충성스럽고 강인한 견종이랍니다. 🚜',
+  },
+  {
+    korean: '엔틀부커 마운틴 독', english: 'Entlebucher Mountain Dog',
+    apiPath: 'mountain/entlebucher', wikiTitle: 'Entlebucher Mountain Dog',
+    description: '스위스 마운틴독 중 가장 작은 견종! 가축을 몰았어요. 활발하고 충성스러운 견종이랍니다. 🐄',
+  },
+  {
+    korean: '어펜젤러 마운틴 독', english: 'Appenzeller Mountain Dog',
+    apiPath: 'mountain/appenzeller', wikiTitle: 'Appenzeller Sennenhund',
+    description: '스위스 산악 지대의 목양견! 에너지가 넘쳐요. 활발하고 충성스러운 작업견이랍니다. 🔔',
+  },
+  {
+    korean: '로트와일러', english: 'Rottweiler',
+    apiPath: 'rottweiler', wikiTitle: 'Rottweiler',
+    description: '독일 출신의 강력한 경비견! 충성스럽고 용감해요. 가족을 지키는 든든한 견종이랍니다. 💪',
+  },
+  {
+    korean: '도베르만 핀셔', english: 'Doberman Pinscher',
+    apiPath: 'doberman', wikiTitle: 'Doberman Pinscher',
+    description: '독일 출신의 우아한 경비견! 지능이 높고 충성스러워요. 날렵하고 용감한 견종이랍니다. 🎖️',
+  },
+  {
+    korean: '복서', english: 'Boxer',
+    apiPath: 'boxer', wikiTitle: 'Boxer (dog)',
+    description: '독일 출신의 활발한 견종! 장난기 많고 에너지 넘쳐요. 가족을 사랑하는 충성스러운 견종이랍니다. 🥊',
+  },
+  {
+    korean: '그레이트 피레니즈', english: 'Great Pyrenees',
+    apiPath: 'pyrenees', wikiTitle: 'Great Pyrenees',
+    description: '피레네 산맥의 순백색 목양견! 양 떼를 지켰어요. 온순하고 보호 본능이 강한 거대 견종이랍니다. ⛰️',
+  },
+  {
+    korean: '알래스칸 말라뮤트', english: 'Alaskan Malamute',
+    apiPath: 'malamute', wikiTitle: 'Alaskan Malamute',
+    description: '알래스카 썰매견! 강력하고 지구력이 뛰어나요. 친근하고 충성스러운 북극 견종이랍니다. 🛷',
+  },
+  {
+    korean: '시베리안 허스키', english: 'Siberian Husky',
+    apiPath: 'husky', wikiTitle: 'Siberian Husky',
+    description: '시베리아 썰매견! 파란 눈이 아름다워요. 활발하고 장난기 많은 견종이랍니다. 🐺',
+  },
+  {
+    korean: '사모예드', english: 'Samoyed',
+    apiPath: 'samoyed', wikiTitle: 'Samoyed (dog)',
+    description: '러시아 출신의 순백색 스피츠! 항상 웃는 표정이에요. 명랑하고 다정한 북극 견종이랍니다. 😊',
+  },
+  {
+    korean: '아키타', english: 'Akita',
+    apiPath: 'akita', wikiTitle: 'Akita (dog)',
+    description: '일본 국견으로 충성심이 강해요! 하치코로 유명해졌어요. 위엄 있고 용감한 견종이랍니다. 🇯🇵',
+  },
+  {
+    korean: '시바 이누', english: 'Shiba Inu',
+    apiPath: 'shibainu', wikiTitle: 'Shiba Inu',
+    description: '일본 소형 스피츠! 여우 같은 외모예요. 독립적이고 충성스러운 견종이랍니다. 🦊',
+  },
+  {
+    korean: '차우차우', english: 'Chow Chow',
+    apiPath: 'chow', wikiTitle: 'Chow Chow',
+    description: '중국 출신의 사자 같은 견종! 파란 혀가 특징이에요. 독립적이고 위엄 있는 견종이랍니다. 👅',
+  },
+  {
+    korean: '샤페이', english: 'Shar Pei',
+    apiPath: 'sharpei', wikiTitle: 'Shar Pei',
+    description: '중국 출신의 주름진 피부 견종! 독특한 외모예요. 충성스럽고 독립적인 견종이랍니다. 🥟',
+  },
+  {
+    korean: '시츄', english: 'Shih Tzu',
+    apiPath: 'shihtzu', wikiTitle: 'Shih Tzu',
+    description: '중국 황실의 애완견! 긴 털이 우아해요. 다정하고 명랑한 소형견이랍니다. 👑',
+  },
+  {
+    korean: '라사 압소', english: 'Lhasa Apso',
+    apiPath: 'lhasa', wikiTitle: 'Lhasa Apso',
+    description: '티베트 사원의 파수견! 긴 털로 덮여 있어요. 독립적이고 충성스러운 소형견이랍니다. 🏯',
+  },
+  {
+    korean: '페키니즈', english: 'Pekingese',
+    apiPath: 'pekinese', wikiTitle: 'Pekingese',
+    description: '중국 황실 전용 애완견! 사자 같은 외모예요. 자존심 강하고 용감한 소형견이랍니다. 🦁',
+  },
+  {
+    korean: '티베탄 마스티프', english: 'Tibetan Mastiff',
+    apiPath: 'mastiff/tibetan', wikiTitle: 'Tibetan Mastiff',
+    description: '티베트 고산 지대의 거대 견종! 사자 같은 갈기가 특징이에요. 독립적이고 보호 본능이 강한 견종이랍니다. 🦁',
+  },
+  {
+    korean: '달마시안', english: 'Dalmatian',
+    apiPath: 'dalmatian', wikiTitle: 'Dalmatian (dog)',
+    description: '점박이 무늬의 크로아티아 견종! 마차 경호견이었어요. 활발하고 에너지 넘치는 견종이랍니다. 🚒',
+  },
+  {
+    korean: '웨이머라너', english: 'Weimaraner',
+    apiPath: 'weimaraner', wikiTitle: 'Weimaraner',
+    description: '독일 출신의 회색 사냥개! 귀족의 사냥 동반자였어요. 지능이 높고 활발한 견종이랍니다. 🌫️',
+  },
+  {
+    korean: '비즐라', english: 'Vizsla',
+    apiPath: 'vizsla', wikiTitle: 'Vizsla',
+    description: '헝가리 출신의 황금빛 사냥개! 다정하고 애정 넘쳐요. 활발하고 충성스러운 견종이랍니다. 🇭🇺',
+  },
+  {
+    korean: '로디지안 리지백', english: 'Rhodesian Ridgeback',
+    apiPath: 'ridgeback/rhodesian', wikiTitle: 'Rhodesian Ridgeback',
+    description: '남아공 출신의 사자 사냥개! 등에 털이 거꾸로 자라요. 용감하고 충성스러운 견종이랍니다. 🦁',
+  },
+  {
+    korean: '불 테리어', english: 'Bull Terrier',
+    apiPath: 'terrier/bull', wikiTitle: 'Bull Terrier',
+    description: '계란형 머리의 영국 테리어! 장난기 많고 활발해요. 충성스럽고 다정한 견종이랍니다. 🥚',
+  },
+  {
+    korean: '미니어처 불 테리어', english: 'Miniature Bull Terrier',
+    apiPath: 'terrier/bull/miniature', wikiTitle: 'Miniature Bull Terrier',
+    description: '불 테리어의 소형 버전! 에너지가 넘쳐요. 용감하고 장난기 많은 소형견이랍니다. 🎾',
+  },
+  {
+    korean: '스태퍼드셔 불 테리어', english: 'Staffordshire Bull Terrier',
+    apiPath: 'terrier/staffordshire', wikiTitle: 'Staffordshire Bull Terrier',
+    description: '영국 출신의 근육질 테리어! 아이들을 사랑해요. 용감하고 다정한 견종이랍니다. 💪',
+  },
+  {
+    korean: '아메리칸 스태퍼드셔 테리어', english: 'American Staffordshire Terrier',
+    apiPath: 'terrier/american', wikiTitle: 'American Staffordshire Terrier',
+    description: '미국에서 개량된 강인한 테리어! 충성스럽고 용감해요. 가족을 사랑하는 견종이랍니다. 🇺🇸',
+  },
+  {
+    korean: '아메리칸 핏불 테리어', english: 'American Pit Bull Terrier',
+    apiPath: 'pitbull', wikiTitle: 'American Pit Bull Terrier',
+    description: '미국 출신의 강인한 견종! 충성스럽고 용감해요. 오해 많지만 다정한 가족견이랍니다. 💕',
+  },
+  {
+    korean: '보더 테리어', english: 'Border Terrier',
+    apiPath: 'terrier/border', wikiTitle: 'Border Terrier',
+    description: '영국 국경 지대 출신 테리어! 여우 사냥에 쓰였어요. 활발하고 다정한 소형견이랍니다. 🦊',
+  },
+  {
+    korean: '케언 테리어', english: 'Cairn Terrier',
+    apiPath: 'terrier/cairn', wikiTitle: 'Cairn Terrier',
+    description: '스코틀랜드 출신 테리어! 오즈의 마법사 토토로 유명해요. 명랑하고 용감한 소형견이랍니다. 🐾',
+  },
+  {
+    korean: '웨스트 하이랜드 화이트 테리어', english: 'West Highland White Terrier',
+    apiPath: 'terrier/westhighland', wikiTitle: 'West Highland White Terrier',
+    description: '새하얀 스코틀랜드 테리어! 자신감 넘쳐요. 활발하고 다정한 소형견이랍니다. ⚪',
+  },
+  {
+    korean: '스코티시 테리어', english: 'Scottish Terrier',
+    apiPath: 'terrier/scottish', wikiTitle: 'Scottish Terrier',
+    description: '스코틀랜드 출신의 검은 테리어! 위엄 있고 독립적이에요. 충성스럽고 용감한 소형견이랍니다. 🏴󠁧󠁢󠁳󠁣󠁴󠁿',
+  },
+  {
+    korean: '실리햄 테리어', english: 'Sealyham Terrier',
+    apiPath: 'terrier/sealyham', wikiTitle: 'Sealyham Terrier',
+    description: '웨일스 출신의 흰색 테리어! 턱수염이 귀여워요. 차분하고 다정한 희귀 견종이랍니다. 🏴󠁧󠁢󠁷󠁬󠁳󠁿',
+  },
+  {
+    korean: '댄디 딘몬트 테리어', english: 'Dandie Dinmont Terrier',
+    apiPath: 'terrier/dandie', wikiTitle: 'Dandie Dinmont Terrier',
+    description: '스코틀랜드 출신의 독특한 테리어! 긴 몸과 짧은 다리예요. 독립적이고 다정한 희귀 견종이랍니다. 🎩',
+  },
+  {
+    korean: '스카이 테리어', english: 'Skye Terrier',
+    apiPath: 'terrier/skye', wikiTitle: 'Skye Terrier',
+    description: '스코틀랜드 스카이섬 출신! 긴 털로 덮여 있어요. 충성스럽고 용감한 희귀 견종이랍니다. 🏴󠁧󠁢󠁳󠁣󠁴󠁿',
+  },
+  {
+    korean: '오스트레일리안 테리어', english: 'Australian Terrier',
+    apiPath: 'terrier/australian', wikiTitle: 'Australian Terrier',
+    description: '호주 최초의 토종 테리어! 뱀 퇴치에 쓰였어요. 용감하고 다정한 소형견이랍니다. 🦘',
+  },
+  {
+    korean: '실키 테리어', english: 'Silky Terrier',
+    apiPath: 'terrier/silky', wikiTitle: 'Australian Silky Terrier',
+    description: '호주 출신의 실크 같은 털 테리어! 요크셔와 비슷해요. 명랑하고 활발한 소형견이랍니다. ✨',
+  },
+  {
+    korean: '글렌 오브 이말 테리어', english: 'Glen of Imaal Terrier',
+    apiPath: 'terrier/glen', wikiTitle: 'Glen of Imaal Terrier',
+    description: '아일랜드 출신의 다리 짧은 테리어! 오소리 사냥에 쓰였어요. 용감하고 차분한 희귀 견종이랍니다. 🍀',
+  },
+  {
+    korean: '아이리시 테리어', english: 'Irish Terrier',
+    apiPath: 'terrier/irish', wikiTitle: 'Irish Terrier',
+    description: '아일랜드 출신의 빨간 테리어! 용감하고 충성스러워요. 활발하고 다정한 견종이랍니다. 🔥',
+  },
+  {
+    korean: '케리 블루 테리어', english: 'Kerry Blue Terrier',
+    apiPath: 'terrier/kerry', wikiTitle: 'Kerry Blue Terrier',
+    description: '아일랜드 국견! 파란빛 회색 털이 특징이에요. 다재다능하고 충성스러운 견종이랍니다. 💙',
+  },
+  {
+    korean: '소프트코티드 휘튼 테리어', english: 'Soft-Coated Wheaten Terrier',
+    apiPath: 'terrier/wheaten', wikiTitle: 'Soft-Coated Wheaten Terrier',
+    description: '아일랜드 출신의 밀색 테리어! 부드러운 털이 특징이에요. 명랑하고 다정한 견종이랍니다. 🌾',
+  },
+  {
+    korean: '베들링턴 테리어', english: 'Bedlington Terrier',
+    apiPath: 'terrier/bedlington', wikiTitle: 'Bedlington Terrier',
+    description: '양처럼 생긴 영국 테리어! 우아하고 용감해요. 다정하고 활발한 견종이랍니다. 🐑',
+  },
+  {
+    korean: '에어데일 테리어', english: 'Airedale Terrier',
+    apiPath: 'airedale', wikiTitle: 'Airedale Terrier',
+    description: '테리어의 왕! 가장 큰 테리어예요. 용감하고 지능이 높은 견종이랍니다. 👑',
+  },
+  {
+    korean: '잉글리시 코커 스패니얼', english: 'English Cocker Spaniel',
+    apiPath: 'spaniel/cocker', wikiTitle: 'English Cocker Spaniel',
+    description: '영국 출신의 사냥 스패니얼! 명랑하고 활발해요. 다정하고 충성스러운 견종이랍니다. 🦆',
+  },
+  {
+    korean: '아메리칸 코커 스패니얼', english: 'American Cocker Spaniel',
+    apiPath: 'spaniel/cocker', wikiTitle: 'American Cocker Spaniel',
+    description: '미국에서 개량된 코커 스패니얼! 귀엽고 명랑해요. 가족을 사랑하는 견종이랍니다. 🎀',
+  },
+  {
+    korean: '잉글리시 스프링어 스패니얼', english: 'English Springer Spaniel',
+    apiPath: 'spaniel/springer', wikiTitle: 'English Springer Spaniel',
+    description: '영국 출신의 활발한 스패니얼! 에너지가 넘쳐요. 사냥과 가족견으로 훌륭한 견종이랍니다. 🌱',
+  },
+  {
+    korean: '웰시 스프링어 스패니얼', english: 'Welsh Springer Spaniel',
+    apiPath: 'spaniel/welsh', wikiTitle: 'Welsh Springer Spaniel',
+    description: '웨일스 출신의 붉은 스패니얼! 충성스럽고 다정해요. 에너지 넘치는 사냥개랍니다. 🏴󠁧󠁢󠁷󠁬󠁳󠁿',
+  },
+  {
+    korean: '필드 스패니얼', english: 'Field Spaniel',
+    apiPath: 'spaniel/field', wikiTitle: 'Field Spaniel',
+    description: '영국 들판의 검은 스패니얼! 차분하고 온순해요. 조용하고 다정한 견종이랍니다. 🌾',
+  },
+  {
+    korean: '서섹스 스패니얼', english: 'Sussex Spaniel',
+    apiPath: 'spaniel/sussex', wikiTitle: 'Sussex Spaniel',
+    description: '영국 서섹스 출신의 황금빛 스패니얼! 느리지만 끈기 있어요. 차분하고 다정한 희귀 견종이랍니다. 🍂',
+  },
+  {
+    korean: '클럼버 스패니얼', english: 'Clumber Spaniel',
+    apiPath: 'spaniel/clumber', wikiTitle: 'Clumber Spaniel',
+    description: '가장 큰 스패니얼! 영국 귀족의 사냥개였어요. 온순하고 느긋한 견종이랍니다. 👑',
+  },
+  {
+    korean: '보이킨 스패니얼', english: 'Boykin Spaniel',
+    apiPath: 'spaniel/boykin', wikiTitle: 'Boykin Spaniel',
+    description: '사우스캐롤라이나 출신의 갈색 스패니얼! 칠면조 사냥에 뛰어나요. 다정하고 열정적인 견종이랍니다. 🦃',
+  },
+  {
+    korean: '아메리칸 워터 스패니얼', english: 'American Water Spaniel',
+    apiPath: 'spaniel/water', wikiTitle: 'American Water Spaniel',
+    description: '위스콘신 출신의 워터 스패니얼! 물과 육지 모두 능숙해요. 다재다능한 사냥개랍니다. 🦆',
+  },
+  {
+    korean: '아일랜드 워터 스패니얼', english: 'Irish Water Spaniel',
+    apiPath: 'spaniel/irish', wikiTitle: 'Irish Water Spaniel',
+    description: '가장 큰 스패니얼! 곱슬털과 쥐꼬리가 특징이에요. 물 사냥에 뛰어난 견종이랍니다. 💦',
+  },
+  {
+    korean: '브리타니 스패니얼', english: 'Brittany Spaniel',
+    apiPath: 'spaniel/brittany', wikiTitle: 'Brittany (dog)',
+    description: '프랑스 출신의 활발한 포인팅독! 에너지가 넘쳐요. 사냥과 가족견으로 훌륭한 견종이랍니다. 🎯',
+  },
+  {
+    korean: '잉글리시 세터', english: 'English Setter',
+    apiPath: 'setter/english', wikiTitle: 'English Setter',
+    description: '영국 출신의 우아한 세터! 깃털 같은 털이 아름다워요. 온순하고 다정한 사냥개랍니다. 🪶',
+  },
+  {
+    korean: '아이리시 세터', english: 'Irish Setter',
+    apiPath: 'setter/irish', wikiTitle: 'Irish Setter',
+    description: '빨간 털의 아일랜드 세터! 활발하고 장난기 많아요. 아름답고 에너지 넘치는 견종이랍니다. 🔥',
+  },
+  {
+    korean: '고든 세터', english: 'Gordon Setter',
+    apiPath: 'setter/gordon', wikiTitle: 'Gordon Setter',
+    description: '스코틀랜드 출신의 검은 세터! 가장 크고 강인해요. 충성스럽고 지능이 높은 견종이랍니다. 🏴󠁧󠁢󠁳󠁣󠁴󠁿',
+  },
+  {
+    korean: '잉글리시 포인터', english: 'English Pointer',
+    apiPath: 'pointer', wikiTitle: 'Pointer (dog)',
+    description: '영국 출신의 우아한 포인터! 사냥감을 가리켜요. 날렵하고 에너지 넘치는 견종이랍니다. 👉',
+  },
+  {
+    korean: '저먼 쇼트헤어드 포인터', english: 'German Shorthaired Pointer',
+    apiPath: 'pointer/german', wikiTitle: 'German Shorthaired Pointer',
+    description: '독일 출신의 만능 사냥개! 물과 육지 모두 뛰어나요. 지능이 높고 활발한 견종이랍니다. 🏃',
+  },
+  {
+    korean: '저먼 와이어헤어드 포인터', english: 'German Wirehaired Pointer',
+    apiPath: 'pointer/germanwire', wikiTitle: 'German Wirehaired Pointer',
+    description: '거친 털의 독일 포인터! 악천후에도 강해요. 충성스럽고 다목적 사냥개랍니다. 🌧️',
+  },
+  {
+    korean: '와이마라너', english: 'Weimaraner',
+    apiPath: 'weimaraner', wikiTitle: 'Weimaraner',
+    description: '회색 유령이라 불리는 독일 사냥개! 우아하고 지능이 높아요. 활발하고 충성스러운 견종이랍니다. 👻',
+  },
+  {
+    korean: '비즐라', english: 'Vizsla',
+    apiPath: 'vizsla', wikiTitle: 'Vizsla',
+    description: '헝가리의 황금빛 사냥개! 애정이 넘쳐요. 활발하고 다정한 견종이랍니다. 🇭🇺',
+  },
+  {
+    korean: '브라코 이탈리아노', english: 'Bracco Italiano',
+    apiPath: 'bracco', wikiTitle: 'Bracco Italiano',
+    description: '이탈리아 최초의 포인터! 온순하고 지능이 높아요. 우아하고 다정한 사냥개랍니다. 🇮🇹',
+  },
+  {
+    korean: '스피노네 이탈리아노', english: 'Spinone Italiano',
+    apiPath: 'spinone', wikiTitle: 'Spinone Italiano',
+    description: '이탈리아의 거친 털 포인터! 온순하고 차분해요. 다정하고 충성스러운 견종이랍니다. 🧔',
+  },
+  {
+    korean: '와이어헤어드 포인팅 그리펀', english: 'Wirehaired Pointing Griffon',
+    apiPath: 'griffon/wirehaired', wikiTitle: 'Wirehaired Pointing Griffon',
+    description: '네덜란드 출신의 거친 털 사냥개! 다재다능해요. 충성스럽고 지능이 높은 견종이랍니다. 🦅',
+  },
+  {
+    korean: '푸들', english: 'Poodle',
+    apiPath: 'poodle/standard', wikiTitle: 'Poodle',
+    description: '프랑스 국견! 스탠다드, 미니어처, 토이가 있어요. 지능이 높고 우아한 견종이랍니다. 🎀',
+  },
+  {
+    korean: '미니어처 푸들', english: 'Miniature Poodle',
+    apiPath: 'poodle/miniature', wikiTitle: 'Poodle',
+    description: '중형 푸들! 지능이 높고 활발해요. 우아하고 다정한 견종이랍니다. 🎩',
+  },
+  {
+    korean: '토이 푸들', english: 'Toy Poodle',
+    apiPath: 'poodle/toy', wikiTitle: 'Poodle',
+    description: '소형 푸들! 영리하고 명랑해요. 귀엽고 다정한 반려견이랍니다. 🐩',
+  },
+  {
+    korean: '비숑 프리제', english: 'Bichon Frise',
+    apiPath: 'bichon/frise', wikiTitle: 'Bichon Frise',
+    description: '프랑스 출신의 솜뭉치 같은 견종! 항상 행복해 보여요. 명랑하고 다정한 소형견이랍니다. ☁️',
+  },
+  {
+    korean: '하바니즈', english: 'Havanese',
+    apiPath: 'havanese', wikiTitle: 'Havanese',
+    description: '쿠바 출신의 실크 같은 털 견종! 애정이 넘쳐요. 명랑하고 다정한 소형견이랍니다. 🇨🇺',
+  },
+  {
+    korean: '말티즈', english: 'Maltese',
+    apiPath: 'maltese', wikiTitle: 'Maltese (dog)',
+    description: '몰타 출신의 순백색 소형견! 고대부터 귀족이 사랑했어요. 다정하고 우아한 견종이랍니다. 👑',
+  },
+  {
+    korean: '볼로네즈', english: 'Bolognese',
+    apiPath: 'bolognese', wikiTitle: 'Bolognese (dog)',
+    description: '이탈리아 볼로냐의 흰 소형견! 귀족의 애완견이었어요. 온순하고 헌신적인 견종이랍니다. 🇮🇹',
+  },
+  {
+    korean: '코튼 드 툴레아', english: 'Coton de Tulear',
+    apiPath: 'coton', wikiTitle: 'Coton de Tulear',
+    description: '마다가스카르의 솜 같은 견종! 왕실이 사랑했어요. 명랑하고 다정한 희귀 견종이랍니다. 🏝️',
+  },
+  {
+    korean: '로첸', english: 'Lowchen',
+    apiPath: 'lowchen', wikiTitle: 'Lowchen',
+    description: '작은 사자개! 유럽 귀족의 애완견이었어요. 명랑하고 애정 넘치는 희귀 견종이랍니다. 🦁',
+  },
+  {
+    korean: '치와와', english: 'Chihuahua',
+    apiPath: 'chihuahua', wikiTitle: 'Chihuahua (dog)',
+    description: '세계에서 가장 작은 견종! 멕시코 출신이에요. 용감하고 충성스러운 초소형견이랍니다. 🌮',
+  },
+  {
+    korean: '요크셔 테리어', english: 'Yorkshire Terrier',
+    apiPath: 'terrier/yorkshire', wikiTitle: 'Yorkshire Terrier',
+    description: '영국 요크셔 출신의 작은 테리어! 긴 실크 같은 털이 아름다워요. 용감하고 활발한 소형견이랍니다. 🎀',
+  },
+  {
+    korean: '포메라니안', english: 'Pomeranian',
+    apiPath: 'pomeranian', wikiTitle: 'Pomeranian',
+    description: '폭신한 털을 가진 작은 스피츠! 여우 같은 얼굴이 귀여워요. 명랑하고 활발한 소형견이랍니다. 🦊',
+  },
+  {
+    korean: '시바 이누', english: 'Shiba Inu',
+    apiPath: 'shibainu', wikiTitle: 'Shiba Inu',
+    description: '일본 소형 스피츠! 여우 같은 외모예요. 독립적이고 충성스러운 견종이랍니다. 🦊',
+  },
+  {
+    korean: '보스턴 테리어', english: 'Boston Terrier',
+    apiPath: 'terrier/boston', wikiTitle: 'Boston Terrier',
+    description: '미국 보스턴 출신의 턱시도를 입은 견종! 젠틀맨 같아요. 다정하고 명랑한 소형견이랍니다. 🎩',
+  },
+  {
+    korean: '미니어처 슈나우저', english: 'Miniature Schnauzer',
+    apiPath: 'schnauzer/miniature', wikiTitle: 'Miniature Schnauzer',
+    description: '독일 출신의 턱수염 난 소형견! 지능이 높고 활발해요. 경비견 본능이 강한 견종이랍니다. 🧔',
+  },
+  {
+    korean: '카발리에 킹 찰스 스패니얼', english: 'Cavalier King Charles Spaniel',
+    apiPath: 'spaniel/cavalier', wikiTitle: 'Cavalier King Charles Spaniel',
+    description: '영국 왕실이 사랑한 스패니얼! 온순하고 다정해요. 무릎 위의 귀족 견종이랍니다. 👑',
+  },
+  {
+    korean: '시츄', english: 'Shih Tzu',
+    apiPath: 'shihtzu', wikiTitle: 'Shih Tzu',
+    description: '중국 황실의 애완견! 긴 털이 우아해요. 다정하고 명랑한 소형견이랍니다. 👑',
+  },
+  {
+    korean: '미니어처 핀셔', english: 'Miniature Pinscher',
+    apiPath: 'pinscher/miniature', wikiTitle: 'Miniature Pinscher',
+    description: '작은 도베르만 같은 견종! 자신감 넘쳐요. 활발하고 용감한 소형견이랍니다. 🐎',
+  },
+  {
+    korean: '파피용', english: 'Papillon',
+    apiPath: 'papillon', wikiTitle: 'Papillon',
+    description: '나비 귀를 가진 견종! 우아하고 지능이 높아요. 명랑하고 사교적인 소형견이랍니다. 🦋',
+  },
+  {
+    korean: '퍼그', english: 'Pug',
+    apiPath: 'pug', wikiTitle: 'Pug',
+    description: '주름진 얼굴의 중국 견종! 짧은 주둥이가 특징이에요. 장난기 많고 다정한 소형견이랍니다. 😊',
+  },
+  {
+    korean: '잭 러셀 테리어', english: 'Jack Russell Terrier',
+    apiPath: 'terrier/jackrussell', wikiTitle: 'Jack Russell Terrier',
+    description: '영국 출신의 활발한 사냥 테리어! 에너지가 넘쳐요. 지능이 높고 용감한 소형견이랍니다. ⚡',
+  },
+  {
+    korean: '샤페이', english: 'Shar Pei',
+    apiPath: 'sharpei', wikiTitle: 'Shar Pei',
+    description: '중국 출신의 주름진 피부 견종! 독특한 외모예요. 충성스럽고 독립적인 견종이랍니다. 🥟',
+  },
+  {
+    korean: '차우차우', english: 'Chow Chow',
+    apiPath: 'chow', wikiTitle: 'Chow Chow',
+    description: '중국 출신의 사자 같은 견종! 파란 혀가 특징이에요. 독립적이고 위엄 있는 견종이랍니다. 👅',
+  },
+  {
+    korean: '래브라두들', english: 'Labradoodle',
+    apiPath: 'labradoodle', wikiTitle: 'Labradoodle',
+    description: '래브라도와 푸들의 믹스! 저알레르기성 털을 가졌어요. 다정하고 지능이 높은 견종이랍니다. 🐩',
+  },
+  {
+    korean: '골든두들', english: 'Goldendoodle',
+    apiPath: 'goldendoodle', wikiTitle: 'Goldendoodle',
+    description: '골든 리트리버와 푸들의 믹스! 곱슬곱슬한 털이 귀여워요. 친근하고 사교적인 견종이랍니다. 🎀',
+  },
+  {
+    korean: '코카푸', english: 'Cockapoo',
+    apiPath: 'cockapoo', wikiTitle: 'Cockapoo',
+    description: '코커 스패니얼과 푸들의 믹스! 애정이 넘쳐요. 명랑하고 다정한 견종이랍니다. 💕',
+  },
+  {
+    korean: '말티푸', english: 'Maltipoo',
+    apiPath: 'maltipoo', wikiTitle: 'Maltipoo',
+    description: '말티즈와 푸들의 믹스! 작고 귀여워요. 애정 넘치고 장난기 많은 소형견이랍니다. ☁️',
+  },
+  {
+    korean: '슈나우저 푸들 믹스', english: 'Schnoodle',
+    apiPath: 'schnoodle', wikiTitle: 'Schnoodle',
+    description: '슈나우저와 푸들의 믹스! 지능이 매우 높아요. 활발하고 충성스러운 견종이랍니다. 🧠',
+  },
+  {
+    korean: '퍼그들', english: 'Puggle',
+    apiPath: 'puggle', wikiTitle: 'Puggle',
+    description: '퍼그와 비글의 믹스! 사냥개 본능과 애교를 모두 가졌어요. 명랑하고 호기심 많은 견종이랍니다. 🐾',
+  },
+  {
+    korean: '치와푸', english: 'Chipoo',
+    apiPath: 'chipoo', wikiTitle: 'Chipoo',
+    description: '치와와와 푸들의 믹스! 초소형견이에요. 활발하고 애정 넘치는 견종이랍니다. 💖',
+  },
+  {
+    korean: '요키푸', english: 'Yorkipoo',
+    apiPath: 'yorkipoo', wikiTitle: 'Yorkipoo',
+    description: '요크셔 테리어와 푸들의 믹스! 저알레르기성이에요. 명랑하고 애교 많은 소형견이랍니다. 🎭',
+  },
+  {
+    korean: '포메푸', english: 'Pomapoo',
+    apiPath: 'pomapoo', wikiTitle: 'Pomapoo',
+    description: '포메라니안과 푸들의 믹스! 폭신한 털이 사랑스러워요. 활발하고 다정한 초소형견이랍니다. 🌟',
+  },
+];

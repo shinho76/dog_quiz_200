@@ -127,8 +127,8 @@ h1 {
 /* ── Level Selection Buttons ────────────── */
 .level-buttons {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 7px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
   width: 100%;
   margin-top: 1.5rem;
 }
@@ -136,8 +136,8 @@ h1 {
 .btn-level {
   background: white;
   border: 2.5px solid #FFD4D4;
-  border-radius: 10px;
-  padding: 0.7rem 0.4rem;
+  border-radius: 12px;
+  padding: 0.9rem 0.6rem;
   cursor: pointer;
   font-family: inherit;
   transition: all 0.2s ease;
@@ -155,14 +155,14 @@ h1 {
 }
 
 .level-num {
-  font-size: 0.9rem;
+  font-size: 1.05rem;
   font-weight: 900;
   color: var(--color-primary);
-  margin-bottom: 0.15rem;
+  margin-bottom: 0.2rem;
 }
 
 .level-desc {
-  font-size: 0.62rem;
+  font-size: 0.72rem;
   font-weight: 600;
   color: var(--color-text-light);
 }
@@ -643,8 +643,8 @@ h1 {
 /* ── End Level Buttons ───────────────────── */
 .end-level-buttons {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 5px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
   width: 100%;
   margin-bottom: 1rem;
 }
@@ -652,8 +652,8 @@ h1 {
 .btn-level-end {
   background: white;
   border: 2.5px solid #FFD4D4;
-  border-radius: 9px;
-  padding: 0.55rem 0.35rem;
+  border-radius: 11px;
+  padding: 0.75rem 0.5rem;
   cursor: pointer;
   font-family: inherit;
   transition: all 0.2s ease;
@@ -671,14 +671,14 @@ h1 {
 }
 
 .btn-level-end .level-num {
-  font-size: 0.78rem;
+  font-size: 0.92rem;
   font-weight: 900;
   color: var(--color-primary);
-  margin-bottom: 0.08rem;
+  margin-bottom: 0.12rem;
 }
 
 .btn-level-end .level-desc {
-  font-size: 0.58rem;
+  font-size: 0.68rem;
   font-weight: 600;
   color: var(--color-text-light);
 }

@@ -3,10 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>강아지 퀴즈 게임 🐶</title>
+  <title>강아지 퀴즈 🐾 - 200종</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- 폭죽 캔버스 -->
+  <canvas id="confetti-canvas"></canvas>
+
   <!-- 시작 화면 -->
   <div id="screen-welcome" class="screen active">
     <div class="welcome-content">
@@ -45,40 +51,52 @@
 
   <!-- 퀴즈 화면 -->
   <div id="screen-quiz" class="screen">
-    <div class="quiz-header">
-      <div class="progress-bar">
-        <div id="progress-fill" class="progress-fill"></div>
-      </div>
-      <div class="quiz-info">
-        <span id="question-num">1 / 10</span>
-        <span id="timer">⏱️ 15</span>
-        <span id="current-score">0점</span>
-      </div>
-    </div>
+    <div class="quiz-container">
 
-    <div class="quiz-body">
-      <div id="flip-card" class="flip-card">
-        <div class="flip-card-inner">
+      <header class="quiz-header">
+        <div class="question-counter">
+          <span id="q-current">1</span> / <span id="q-total">10</span>
+        </div>
+        <div class="score-display">점수: <span id="score">0</span><span class="score-max"> / 100</span></div>
+      </header>
+
+      <div class="timer-bar-container">
+        <div id="timer-bar" class="timer-bar"></div>
+      </div>
+      <div class="timer-label"><span id="timer-count">15</span>초</div>
+
+      <!-- 플립 카드 -->
+      <div class="flip-card" id="flip-card">
+        <div class="flip-card-inner" id="flip-card-inner">
+
+          <!-- 앞면: 텍스트 힌트 -->
           <div class="flip-card-front">
-            <p class="hint-label">🐾 강아지 설명</p>
-            <p id="description" class="description"></p>
-            <p class="flip-hint">👆 카드를 탭하면 사진을 볼 수 있어요</p>
+            <span class="front-score-badge">🏅 글자만 맞추면 10점!</span>
+            <p class="clue-icon">🔍</p>
+            <p id="clue-content" class="clue-content"></p>
+            <span class="tap-hint">👆 탭하면 사진 확인 (5점)</span>
           </div>
+
+          <!-- 뒷면: 사진 -->
           <div class="flip-card-back">
-            <img id="breed-image" src="" alt="강아지">
+            <div id="loading-spinner" class="spinner"></div>
+            <img id="dog-photo" src="" alt="강아지 사진">
+            <div id="photo-fallback" class="photo-error">사진을 불러올 수 없어요</div>
+            <span class="back-score-badge">📸 5점</span>
           </div>
+
         </div>
       </div>
 
-      <div id="answer-grid" class="answer-grid"></div>
-    </div>
+      <p class="question-text">이 강아지의 품종은 무엇일까요?</p>
 
-    <div id="breed-info-sheet" class="info-sheet">
-      <div class="info-sheet-content">
-        <button class="info-close">×</button>
-        <h3 id="info-name"></h3>
-        <p id="info-description"></p>
+      <div id="answer-grid" class="answer-grid">
+        <button class="btn-answer" data-index="0"></button>
+        <button class="btn-answer" data-index="1"></button>
+        <button class="btn-answer" data-index="2"></button>
+        <button class="btn-answer" data-index="3"></button>
       </div>
+
     </div>
   </div>
 
@@ -118,9 +136,18 @@
     </div>
   </div>
 
-  <canvas id="confetti"></canvas>
-  <audio id="sound-correct" src="audio/bark.mp3"></audio>
-  <audio id="sound-wrong" src="audio/growl.mp3"></audio>
+  <!-- 견종 정보 카드 -->
+  <div id="breed-info-sheet" class="breed-info-sheet">
+    <div class="breed-info-content">
+      <div class="breed-info-header">
+        <span id="info-badge" class="info-badge"></span>
+        <h3 id="info-breed-name"></h3>
+        <p id="info-breed-en"></p>
+      </div>
+      <p id="info-description" class="info-description"></p>
+      <button id="info-next-btn" class="btn-next">다음 문제 →</button>
+    </div>
+  </div>
 
   <script src="js/data.js"></script>
   <script src="js/quiz.js"></script>
